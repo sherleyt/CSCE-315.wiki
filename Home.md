@@ -3,7 +3,7 @@
 **Development Log**
 **Project 1 - Phase 2**
 
-- Friday, September 27th - Sunday, September 29th
+- Friday, September 27th - Sunday, September 29th:
   Group met and wrote the parse tree grammar and tested it with the main function.
 - 
   
