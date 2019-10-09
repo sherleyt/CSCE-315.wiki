@@ -5,7 +5,10 @@
 
 - Friday, September 27th - Sunday, September 29th:
   Group met and wrote the parse tree grammar and tested it with the main function.
-- 
+- Thursday, October 3rd
+  Met together for MyRulesBaseListener, Table, and Dbms
+
+
   
 
 
