@@ -3,7 +3,7 @@
 **Development Log**
 **Project 1 - Phase 2**
 
-- Friday, September 27th (Group Meeting):
+- Friday, September 27th (Group Meeting):/n
   Set-up IntelliJ IDE and Antlr4 library/plugin
   Created Rules.g4 to hold parsing instructions
     *Wrote the basic parse tree grammar for batches 1-5
