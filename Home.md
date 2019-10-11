@@ -4,9 +4,9 @@
 **Project 1 - Phase 2**
 
 - Friday, September 27th (Group Meeting):  
-</t>Set-up IntelliJ IDE and Antlr4 library/plugin  
-</t>Created Rules.g4 to hold parsing instructions  
-</t></t>*Wrote the basic parse tree grammar for batches 1-5  
+  Set-up IntelliJ IDE and Antlr4 library/plugin  
+  Created Rules.g4 to hold parsing instructions  
+ * Wrote the basic parse tree grammar for batches 1-5  
 
 - Sunday, September 29th:  
   Created main method to open and read-in text file, and then pass it to the antlr4 parser  
