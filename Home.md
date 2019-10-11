@@ -66,22 +66,22 @@
     *Rewrote saving method  
     *Rewrote loading method  
 
-- Monday, October 7th 
-  Updated Table.java 
-    *Added method to delete table entries 
-    *Updated addition of entries to check if entries were of the datatype described by the column being added to 
-  Updated MyrRulesBaseListener.java 
-    *Added functionality for negative integers 
-    *Created method to create a table containing the combination of the entries of two other tables 
-    *Fixed Insert command to allow insertion from table expressions 
-    *Implemented Update command update the data of all entries matching a certain condition from string input 
-    *Fixed projections also add primary keys to constructed table 
-    *Fixed unions to allow different sized strings when joining similar columns (favoring the larger size) 
-  Updated Rules.g4 
-    *Added negative integers to Integer token 
-  Updated Dbms.java 
-    *Created method to delete tables 
-    *Changed file input and output to be referenced locally to project location 
+- Monday, October 7th  
+  Updated Table.java  
+    *Added method to delete table entries  
+    *Updated addition of entries to check if entries were of the datatype described by the column being added to  
+  Updated MyrRulesBaseListener.java  
+    *Added functionality for negative integers  
+    *Created method to create a table containing the combination of the entries of two other tables  
+    *Fixed Insert command to allow insertion from table expressions  
+    *Implemented Update command update the data of all entries matching a certain condition from string input  
+    *Fixed projections also add primary keys to constructed table  
+    *Fixed unions to allow different sized strings when joining similar columns (favoring the larger size)  
+  Updated Rules.g4  
+    *Added negative integers to Integer token  
+  Updated Dbms.java  
+    *Created method to delete tables  
+    *Changed file input and output to be referenced locally to project location  
 
 **Project 1 - Phase 3** 
 
