@@ -41,7 +41,7 @@
   Updated Rules.g4  
     *Updated conditional rules to handle parenthesis  
 
--Friday, October 4th  
+- Friday, October 4th  
   Updated MyRulesBaseListener.java  
     *Created method to collapse a ParseText Tree into a list of strings  
     *Created method to get parse Table expressions and return a manipulated Table  
@@ -60,13 +60,13 @@
     *Added method to save (and save&close) Tables into drive memory as .csv files  
     *Added method to load .csv files from drive memory into Table  
 
--Saturday, October 5th  
+- Saturday, October 5th  
   Commented Code  
   Updated Dbms.java  
     *Rewrote saving method  
     *Rewrote loading method  
 
--Monday, October 7th 
+- Monday, October 7th 
   Updated Table.java 
     *Added method to delete table entries 
     *Updated addition of entries to check if entries were of the datatype described by the column being added to 
@@ -85,7 +85,7 @@
 
 **Project 1 - Phase 3** 
 
--Friday, October 11th 
+- Friday, October 11th 
   Began implementation of external JAR MovieParser.java 
   Began implementation of JavaFX library 
   Began development and design of GUI interface 
