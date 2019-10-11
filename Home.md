@@ -6,7 +6,7 @@
 - Friday, September 27th (Group Meeting):  
   Set-up IntelliJ IDE and Antlr4 library/plugin  
   Created Rules.g4 to hold parsing instructions  
- * Wrote the basic parse tree grammar for batches 1-5  
+  - Wrote the basic parse tree grammar for batches 1-5  
 
 - Sunday, September 29th:  
   Created main method to open and read-in text file, and then pass it to the antlr4 parser  
