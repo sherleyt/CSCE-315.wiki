@@ -89,7 +89,22 @@
   - Began implementation of external JAR MovieParser.java 
   - Began implementation of JavaFX library 
   - Began development and design of GUI interface 
-
+- Sunday, October 13th
+  - Scrap MovieParser.java, use MovieParser.jar given by P.Taele (found in main directory)
+  - Begin creating scene for GUI, finished scene's dependencies
+  - Implemented basic MovieParser to parse small input
+- Monday, October 14th
+  - Finished SQL code for Query 3 and 4, in context of small input
+- Wednesday, October 15th
+  - Finalized GUI's outlook, with all dependencies finalized as well
+  - Begin SQL code for Query 2 and 5, possibly need another table to track directors
+- Thursday, October 16th
+  - Changed SQL tables and table.java to accommodate the large dataset
+  - Finalized SQL code for all queries
+- Friday, October 17th
+  - Cleaned up code and added comments where needed
+  - Finalized the project as a whole
+  - Done :)
 
     
 
